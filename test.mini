@@ -1,0 +1,46 @@
+// Mini Language Test File
+// This file tests all features of the Mini compiler
+
+// Variable declarations
+var a = 10;
+var b = 20;
+var c = 5;
+
+// Arithmetic operations
+var sum = a + b;
+var diff = b - a;
+var product = a * c;
+var quotient = b / a;
+
+// Print statements
+print(sum);
+print(diff);
+print(product);
+print(quotient);
+
+// If-else statement
+if (a < b) {
+    print(a);
+    var temp = a + 100;
+    print(temp);
+} else {
+    print(b);
+}
+
+// While loop
+var counter = 3;
+while (counter > 0) {
+    print(counter);
+    counter = counter - 1;
+}
+
+// Nested expressions
+var result = (a + b) * c;
+print(result);
+
+// Comparison operations
+var x = 15;
+var y = 15;
+if (x == y) {
+    print(x);
+}
